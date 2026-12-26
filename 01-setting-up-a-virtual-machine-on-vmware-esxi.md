@@ -4,7 +4,7 @@ Steps to Create a Virtual Machine (VM) in VMware ESXi
 VMware ESXi allows you to create and run multiple virtual machines (VMs) on a physical server. You can install Windows, Ubuntu Linux, or other operating systems.
 Step 1: Log in to VMware ESXi
 
-</Markdown>
+
 ![alt text](image.png)
 
 1. Open Google Chrome on your computer.
@@ -16,7 +16,7 @@ https://ESXi-IP-Address/ui(192.168.1.115)
 
 Step 2: Create a New Virtual Machine
 
-</Markdown>
+
 ![alt text](image-1.png)
 
 
@@ -29,7 +29,7 @@ Step 2: Create a New Virtual Machine
 
 Step 3: Configure VM Name and Operating System
 
-</Markdown>
+
 ![alt text](image-2.png)
 
 
@@ -54,7 +54,7 @@ Click Next.
 
 Step 4: Select Storage
 
-</Markdown>
+
 ![alt text](image-3.png)
 
 
@@ -65,7 +65,7 @@ Step 4: Select Storage
 A datastore is the storage location where your VM files will be saved.
 
 Step 5: Configure Virtual Hardware
-</Markdown>
+
 ![alt text](image-4.png)
 
 Configure the hardware:
@@ -80,7 +80,7 @@ You can increase these resources depending on your server capacity.
 
 
 Step 6: Upload Ubuntu ISO File
-</Markdown>
+
 ![alt text](image-5.png)
 
 
