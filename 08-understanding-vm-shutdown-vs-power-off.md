@@ -34,7 +34,7 @@ Shutting down a virtual machine tells the guest operating system to close apps, 
 
 
 Aspect	                    Shut Down (Guest Shutdown)	                              
-How it works                Sends an OS/ACPI shutdown signal (often via guest tools/integration services).
+How it works                Sends an OS/ACPI shutdown signal (often via guest tools/integration services).needs
 Data & file safety	        Safest; gives apps and services time to save and sync.	
 Speed	                    Takes a moment while the OS exits.	
 When to use	                Routine stops, updates, maintenance.	
